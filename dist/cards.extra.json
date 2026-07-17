@@ -2578,7 +2578,7 @@
   {
     "set": "A1",
     "number": 166,
-    "name": "Nidoran\u2640",
+    "name": "Nidoran♀",
     "rarity": "C",
     "image": "cPK_10_001660_00_NIDORAN_FEMALE_C.webp",
     "packs": ["Pikachu"],
@@ -2603,7 +2603,7 @@
     "health": 50,
     "retreatCost": 1,
     "weakness": "fire",
-    "evolvesFrom": "Nidoran\u2640",
+    "evolvesFrom": "Nidoran♀",
     "parallelFoil": false
   },
   {
@@ -2625,7 +2625,7 @@
   {
     "set": "A1",
     "number": 169,
-    "name": "Nidoran\u2642",
+    "name": "Nidoran♂",
     "rarity": "C",
     "image": "cPK_10_001690_00_NIDORAN_MALE_C.webp",
     "packs": ["Pikachu"],
@@ -2650,7 +2650,7 @@
     "health": 50,
     "retreatCost": 1,
     "weakness": "fire",
-    "evolvesFrom": "Nidoran\u2642",
+    "evolvesFrom": "Nidoran♂",
     "parallelFoil": false
   },
   {
@@ -3077,7 +3077,7 @@
   {
     "set": "A1",
     "number": 198,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "C",
     "image": "cPK_10_001980_00_KAMONEGI_C.webp",
     "packs": ["Charizard", "Mewtwo", "Pikachu"],
@@ -4958,7 +4958,7 @@
   {
     "set": "A1a",
     "number": 36,
-    "name": "Flab\u00e9b\u00e9",
+    "name": "Flabébé",
     "rarity": "C",
     "image": "cPK_10_002510_00_FLABEBE_C.webp",
     "packs": ["Mew"],
@@ -4983,7 +4983,7 @@
     "health": 50,
     "retreatCost": 1,
     "weakness": "Dark",
-    "evolvesFrom": "Flab\u00e9b\u00e9",
+    "evolvesFrom": "Flabébé",
     "parallelFoil": false
   },
   {
@@ -5392,7 +5392,7 @@
   {
     "set": "A1a",
     "number": 64,
-    "name": "Pok\u00e9mon Flute",
+    "name": "Pokémon Flute",
     "rarity": "U",
     "image": "cTR_10_000200_00_POKEMONNOFUE_U.webp",
     "packs": ["Mew"],
@@ -7982,7 +7982,7 @@
   {
     "set": "A2",
     "number": 146,
-    "name": "Pok\u00e9mon Communication",
+    "name": "Pokémon Communication",
     "rarity": "U",
     "image": "cTR_10_000280_00_POKEMONTSUUSHIN_U.webp",
     "packs": ["Dialga"],
@@ -11445,7 +11445,7 @@
   {
     "set": "A2b",
     "number": 70,
-    "name": "Pok\u00e9mon Center Lady",
+    "name": "Pokémon Center Lady",
     "rarity": "U",
     "image": "cTR_10_000430_00_POKEMONCENTERNOONEESAN_U.webp",
     "packs": ["Shining"],
@@ -11728,7 +11728,7 @@
   {
     "set": "A2b",
     "number": 89,
-    "name": "Pok\u00e9mon Center Lady",
+    "name": "Pokémon Center Lady",
     "rarity": "SR",
     "image": "cTR_20_000430_00_POKEMONCENTERNOONEESAN_SR.webp",
     "packs": ["Shining"],
@@ -12060,7 +12060,7 @@
   {
     "set": "A2b",
     "number": 111,
-    "name": "Pok\u00e9 Ball",
+    "name": "Poké Ball",
     "rarity": "UR",
     "image": "cTR_20_000030_00_MONSTERBALL_UR.webp",
     "packs": ["Shining"],
@@ -18857,7 +18857,7 @@
   {
     "set": "A3b",
     "number": 102,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "S",
     "image": "cPK_20_001980_00_KAMONEGI_S.webp",
     "packs": ["Eevee"],
@@ -22343,7 +22343,7 @@
   {
     "set": "A4",
     "number": 223,
-    "name": "Nidoran\u2640",
+    "name": "Nidoran♀",
     "rarity": "S",
     "image": "cPK_20_001660_00_NIDORAN_FEMALE_S.webp",
     "packs": ["Lugia"],
@@ -22368,7 +22368,7 @@
     "health": 50,
     "retreatCost": 1,
     "weakness": "fire",
-    "evolvesFrom": "Nidoran\u2640",
+    "evolvesFrom": "Nidoran♀",
     "parallelFoil": false
   },
   {
@@ -22390,7 +22390,7 @@
   {
     "set": "A4",
     "number": 226,
-    "name": "Nidoran\u2642",
+    "name": "Nidoran♂",
     "rarity": "S",
     "image": "cPK_20_001690_00_NIDORAN_MALE_S.webp",
     "packs": ["Ho-Oh"],
@@ -22415,7 +22415,7 @@
     "health": 50,
     "retreatCost": 1,
     "weakness": "fire",
-    "evolvesFrom": "Nidoran\u2642",
+    "evolvesFrom": "Nidoran♂",
     "parallelFoil": false
   },
   {
@@ -23504,7 +23504,7 @@
   {
     "set": "A4a",
     "number": 56,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "C",
     "image": "cPK_10_010710_00_KAMONEGI_C.webp",
     "packs": ["Secluded"],
@@ -28621,7 +28621,7 @@
   {
     "set": "A4b",
     "number": 280,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "C",
     "image": "A4b_280.webp",
     "packs": ["Deluxe"],
@@ -28637,7 +28637,7 @@
   {
     "set": "A4b",
     "number": 281,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "C",
     "image": "A4b_281.webp",
     "packs": ["Deluxe"],
@@ -29146,7 +29146,7 @@
   {
     "set": "A4b",
     "number": 316,
-    "name": "Pok\u00e9mon Communication",
+    "name": "Pokémon Communication",
     "rarity": "U",
     "image": "A4b_316.webp",
     "packs": ["Deluxe"],
@@ -29157,7 +29157,7 @@
   {
     "set": "A4b",
     "number": 317,
-    "name": "Pok\u00e9mon Communication",
+    "name": "Pokémon Communication",
     "rarity": "U",
     "image": "A4b_317.webp",
     "packs": ["Deluxe"],
@@ -29644,7 +29644,7 @@
   {
     "set": "A4b",
     "number": 359,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "AR",
     "image": "A4b_359.webp",
     "packs": ["Deluxe"],
@@ -29866,7 +29866,7 @@
   {
     "set": "A4b",
     "number": 373,
-    "name": "Professor\u2019s Research",
+    "name": "Professor’s Research",
     "rarity": "SR",
     "image": "A4b_373.webp",
     "packs": ["Deluxe"],
@@ -35943,7 +35943,7 @@
   {
     "set": "B1a",
     "number": 66,
-    "name": "Clemont\u2019s Backpack",
+    "name": "Clemont’s Backpack",
     "rarity": "U",
     "image": "cTR_10_001010_00_CITRONNORYUKKU_U.webp",
     "packs": ["Crimson Blaze"],
@@ -36470,7 +36470,7 @@
   {
     "set": "PROMO-A",
     "number": 4,
-    "name": "Pok\u00e9dex",
+    "name": "Pokédex",
     "rarity": "C",
     "image": "cTR_90_000060_00_POKEMONZUKAN_C.webp",
     "type": "item",
@@ -36480,7 +36480,7 @@
   {
     "set": "PROMO-A",
     "number": 5,
-    "name": "Pok\u00e9 Ball",
+    "name": "Poké Ball",
     "rarity": "C",
     "image": "cTR_90_000030_00_MONSTERBALL_C.webp",
     "type": "item",
@@ -36500,7 +36500,7 @@
   {
     "set": "PROMO-A",
     "number": 7,
-    "name": "Professor\u2019s Research",
+    "name": "Professor’s Research",
     "rarity": "C",
     "image": "cTR_90_000040_00_HAKASENOKENKYU_C.webp",
     "type": "supporter",
@@ -36510,7 +36510,7 @@
   {
     "set": "PROMO-A",
     "number": 8,
-    "name": "Pok\u00e9dex",
+    "name": "Pokédex",
     "rarity": "C",
     "image": "cTR_90_000060_01_POKEMONZUKAN_C.webp",
     "type": "item",
@@ -37319,7 +37319,7 @@
   {
     "set": "PROMO-A",
     "number": 62,
-    "name": "Farfetch\u2019d",
+    "name": "Farfetch’d",
     "rarity": "C",
     "image": "cPK_90_001980_00_KAMONEGI_C.webp",
     "packs": ["Vol. 7"],
